@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caminhos do Futuro - Advergame Político</title>
+    <meta name="description" content="Descubra soluções para o futuro do Brasil por região.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- SELECTION SCREEN -->
+        <div id="selection-screen" class="selection-screen">
+            <div class="left-panel">
+                <header>
+                    <div class="badge">Advergame Político</div>
+                    <h1>Caminhos <br><span>do Futuro</span></h1>
+                    <p class="subtitle">Escolha uma região do Brasil e descubra cartinhas com soluções para construir o amanhã.</p>
+                </header>
+            </div>
+
+            <div class="right-panel">
+                <section class="region-section">
+                    <div class="selection-status" id="total-status-selection">Você ainda pode revelar 3 cartas</div>
+                    <div class="section-title">Regiões do Brasil</div>
+                    <div class="region-grid">
+                        <div class="region-card norte" data-region="norte">
+                            <div class="region-circle"></div>
+                            <div class="region-name">Norte</div>
+                            <div class="view-cards">Ver Cartas &rarr;</div>
+                        </div>
+                        <div class="region-card nordeste" data-region="nordeste">
+                            <div class="region-circle"></div>
+                            <div class="region-name">Nordeste</div>
+                            <div class="view-cards">Ver Cartas &rarr;</div>
+                        </div>
+                        <div class="region-card centro-oeste" data-region="centro-oeste">
+                            <div class="region-circle"></div>
+                            <div class="region-name">Centro-Oeste</div>
+                            <div class="view-cards">Ver Cartas &rarr;</div>
+                        </div>
+                        <div class="region-card sudeste" data-region="sudeste">
+                            <div class="region-circle"></div>
+                            <div class="region-name">Sudeste</div>
+                            <div class="view-cards">Ver Cartas &rarr;</div>
+                        </div>
+                        <div class="region-card sul" data-region="sul">
+                            <div class="region-circle"></div>
+                            <div class="region-name">Sul</div>
+                            <div class="view-cards">Ver Cartas &rarr;</div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- GAME SCREEN -->
+        <div id="game-screen" class="game-screen">
+            <button class="back-button" id="btn-back">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                Voltar
+            </button>
+            
+            <header>
+                <div class="region-label">Região</div>
+                <h2 class="region-title" id="region-display-name">Sudeste</h2>
+                <p class="subtitle">Escolha uma cartinha do monte e descubra uma proposta para o futuro.</p>
+            </header>
+
+            <div class="card-area" id="deck">
+                <!-- Cards will be injected by JS -->
+            </div>
+
+            <div class="card-status" id="revealed-status">
+                5 cartas disponíveis • 0 reveladas
+            </div>
+        </div>
+    </div>
+
+    <!-- REVELATION MODAL -->
+    <div class="modal-overlay" id="modal">
+        <div class="modal-content">
+            <div class="modal-tag" id="modal-tag">Sudeste</div>
+            <h2 class="modal-title" id="modal-title">Empregos Verdes</h2>
+            <p class="modal-desc" id="modal-desc">Capacitação para profissões da economia sustentável.</p>
+            <button class="btn-close" id="btn-close-modal">Fechar carta</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
